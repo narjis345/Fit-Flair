@@ -1,0 +1,355 @@
+   * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   }
+
+   body {
+     background-color: #f6f6f6;
+   }
+
+   /* Header */
+  .hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  margin-right: 20px;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+   /* Header */
+   .header {
+     display: flex;
+     flex-flow: row wrap;
+     align-items: center;
+     justify-content: space-between;
+     height: 70PX;
+     background-color: #89A8B2;
+   }
+
+   #d1 {
+     margin-left: 40px;
+     font-size: x-large;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     font-weight: bold;
+   }
+
+   #btn1 {
+     margin-right: 60px;
+     height: 30px;
+     width: 80px;
+     font-size: 20px;
+     border-radius: 5px;
+     border: none;
+     background-color: black;
+     color: white;
+     cursor: pointer;
+   }
+
+   nav a {
+     margin: 0 15px;
+     text-decoration: none;
+     color: black;
+   }
+
+   #cart {
+     height: 30px;
+     width: 30px;
+   }
+
+   /* .login-btn {
+     background-color: black;
+     color: white;
+     padding: 5px 15px;
+     border: none;
+     cursor: pointer;
+    
+   } */
+
+   #btn2 {
+     background: transparent;
+     border: none;
+     cursor: pointer;
+   }
+
+   LI {
+     margin: 10PX;
+     display: inline;
+   }
+    
+   li a{
+       color: #000;
+       text-decoration: none;
+   }
+   .hero {
+     background-color: #e8eff5;
+     display: flex;
+     flex-direction: row-reverse;
+     justify-content: space-between;
+     align-items: center;
+     padding: 50px 50px;
+     flex-wrap: wrap;
+   }
+
+   .hero-text {
+     max-width: 600px;
+   }
+
+   .hero-text h1 {
+     font-size: 32px;
+     margin-bottom: 15px;
+     color: #222;
+   }
+
+   .hero-text p {
+     font-size: 16px;
+     margin-bottom: 20px;
+     color: black;
+   }
+
+   .hero-text button {
+     background-color: #000;
+     color: #fff;
+     padding: 10px 20px;
+     border: none;
+     border-radius: 5px;
+     font-size: 16px;
+     cursor: pointer;
+   }
+
+   .hero img {
+     width: 320px;
+     border-radius: 320px;
+     margin-top: 20px;
+   }
+
+   .section-title {
+     text-align: center;
+     margin: 40px 0 10px;
+     font-size: 26px;
+     font-weight: bold;
+   }
+
+   .section-subtitle {
+     text-align: center;
+     margin-bottom: 30px;
+     color: #666;
+   }
+
+   .product-grid,
+   .category-grid {
+     display: flex;
+     flex-wrap: wrap;
+     /* grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); */
+     gap: 20px;
+     justify-content: center;
+     padding: 0 30px 30px;
+   }
+
+   .card {
+     background-color: #fff;
+     padding: 10px;
+     border-radius: 10px;
+     text-align: center;
+     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+     transition: 0.3s;
+   }
+   .mimg{
+    width: 160px;
+     border-radius: 8px;
+     margin-bottom: 10px;
+     height: 60px;
+   }
+   
+
+   .card:hover {
+     transform: translateY(-5px);
+   }
+
+   .card img {
+     width: 100%;
+     border-radius: 8px;
+     margin-bottom: 10px;
+     height: 500px;
+   }
+
+   .card h4 {
+     margin: 10px 0 5px;
+   }
+
+   .card p {
+     font-size: 14px;
+     color: #555;
+   }
+
+   .btn3 {
+     margin-top: 10px;
+     background-color: #000;
+     color: #fff;
+     padding: 6px 12px;
+     border: none;
+     border-radius: 5px;
+     cursor: pointer;
+   }
+
+   .btn4{
+    margin-top: 10px;
+     background-color: #000;
+     color: #fff;
+     padding: 7px 10px;
+     border: none;
+     border-radius: 5px;
+     cursor: pointer;
+   }
+   .btn4:hover {
+     background-color: #89A8B2;
+     color: #000;
+   }
+   .btn3:hover {
+     background-color: #89A8B2;
+     color: #000;
+   }
+
+   .btn5:hover {
+     background-color: #89A8B2;
+     color: #000;
+   }
+
+
+   #col-btn {
+     text-align: center;
+     margin-bottom: 30px;
+   }
+
+   .btn5{
+      margin-top: 10px;
+     background-color: #000;
+     color: #fff;
+     padding: 10px 20px;
+     border: none;
+     border-radius: 5px;
+     cursor: pointer;
+   }
+
+   footer {
+     background-color: #89A8B2;
+     padding: 15px 20px;
+     text-align: center;
+     font-size: 14px;
+     border-top: 1px solid #aaa;
+   }
+
+   .footer-content {
+     display: flex;
+     justify-content: space-between;
+     flex-wrap: wrap;
+     align-items: center;
+     max-width: 900px;
+     margin: 0 auto;
+     flex-flow: row wrap;
+     height: 100PX;
+     background-color: #89A8B2;
+   }
+
+   .footer-links a {
+     margin: 0 10px;
+     color: #000;
+     text-decoration: none;
+   }
+
+   .footer-links a:hover {
+     text-decoration: underline;
+   }
+   .nav1{
+    text-decoration: underline;
+    font-weight: bold;
+    text-decoration-thickness: 5px;
+   }
+
+   @media (max-width: 768px) {
+  .product-grid,
+  .category-grid {
+    flex-direction: row;
+    align-items: center;
+    padding: 0 50px 40px;
+  }
+  #btn1{
+    display:none;
+  }
+
+  .card img {
+    height: auto;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .hero-text h1 {
+    font-size: 24px;
+  }
+
+  .hero-text p {
+    font-size: 14px;
+  }
+
+  .hero-text button {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  .hero img {
+    width: 100%;
+    max-width: 300px;
+  }
+  .card {
+    width: 95% ;
+    flex-direction: column;
+    align-items: center ;
+    text-align: center;
+    padding: 20px;
+  }
+.hamburger {
+    display: block;
+    padding-left: 10px;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #89A8B2;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    z-index: 999;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    padding: 10px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links ul li {
+    margin: 10px 0;
+    display: block;
+  }
+  .header {
+    position: relative;
+  }
+  
+}
+
+   

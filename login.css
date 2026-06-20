@@ -1,0 +1,303 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body {
+  background-color: #89A8B2;
+}
+
+/* Header */
+.header {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: space-between;
+  height: 70PX;
+  background-color: #89A8B2;
+}
+
+#d1 {
+  margin-left: 40px;
+  font-size: x-large;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: bold;
+}
+
+#btn1 {
+  margin-right: 60px;
+  height: 30px;
+  width: 80px;
+  font-size: 20px;
+  border-radius: 5px;
+  border: none;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: black;
+}
+
+#cart {
+  height: 30px;
+  width: 30px;
+}
+
+.login-btn {
+  background-color: black;
+  color: white;
+  padding: 5px 15px;
+  border: none;
+  cursor: pointer;
+
+}
+
+#btn2 {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+LI {
+  margin: 10PX;
+  display: inline;
+}
+
+li a {
+  color: #000;
+  text-decoration: none;
+}
+
+
+
+main {
+  background: url(./images/man-coat-outside.jpg) no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  height: 650px;
+}
+
+
+
+.wrapper h1 {
+  font-size: 36px;
+  text-align: center;
+}
+
+.wrapper .input-box {
+  position: relative;
+  width: 100%;
+  height: 50px;
+  margin: 30px 0;
+}
+
+.input-box input {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  border: 2px solid black;
+  opacity: 0.7;
+  border-radius: 10px;
+  color: black;
+  padding: 20px 45px 20px 20px;
+}
+
+.input-box input::placeholder {
+  color: black;
+}
+
+.wrapper .remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14.5px;
+  margin: -15px 0px 15px;
+}
+
+.remember-forgot label input {
+  accent-color: black;
+  margin-right: 3px;
+}
+
+.remember-forgot a {
+  color: black;
+  text-decoration: none;
+}
+
+.remember-forgot a:hover {
+  text-decoration: underline;
+}
+
+.wrapper .btn {
+  width: 100%;
+  height: 45px;
+  background-color: black;
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+  cursor: pointer;
+  font-size: 16px;
+  color: white;
+  font-weight: 600;
+}
+ .btn:hover {
+     background-color: #89A8B2;
+     color: black;
+   }
+
+.wrapper .register-link {
+  font-size: 14.5px;
+  text-align: center;
+  margin: 20px 0 15px;
+}
+
+.register-link p a {
+  color: black;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-link p a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #89A8B2;
+  padding: 15px 20px;
+  text-align: center;
+  font-size: 14px;
+  border-top: 1px solid #aaa;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+  flex-flow: row wrap;
+  height: 100PX;
+  background-color: #89A8B2;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #000;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+   .wrapper {
+  width: 420px;
+  background-color: white;
+  border: 2px solid rgba(255, 255, 255, .2);
+  color: black;
+  border-radius: 12px;
+  padding: 30px 40px;
+  margin-left: 15%;
+  box-shadow: 10px black;
+}
+.usr,
+.pwd {
+  opacity: 0.9;
+  height: 30px;
+  width: 30px;
+  position: absolute;
+  right: 2px;
+  top: 15%;
+  transform: translate(-50%);
+  font-size: 20px;
+}
+    .hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  margin-right: 20px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+    padding-left: 10px;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #89A8B2;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    z-index: 999;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    padding: 10px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links ul li {
+    margin: 10px 0;
+    display: block;
+  }
+
+  .header {
+    position: relative;
+  }
+
+  .wrapper {
+    width: 70%;
+    margin: 0 auto;
+    padding: 20px;
+    height: auto;
+  }
+
+  .wrapper h1 {
+    font-size: 28px;
+  }
+
+  .input-box input {
+    font-size: 14px;
+  }
+
+  .btn {
+    font-size: 15px;
+    height: 40px;
+  }
+
+  main {
+    padding: 20px 0;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+    padding: 10px;
+  }
+}
